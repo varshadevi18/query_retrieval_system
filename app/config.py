@@ -1,0 +1,2 @@
+# app/config.py
+API_TOKEN = "87436cd7e9ec09c6ae1c66eb55aa5da937d1ec6c22a032731eb773c9a9727777"
